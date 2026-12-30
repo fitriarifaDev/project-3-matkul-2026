@@ -12,6 +12,10 @@ Route::get('/', function () {
     return redirect('/dashboard');
 });
 
+Route::get('/farmasi', function(){
+    return view('farmasi.home');
+});
+
 // Dashboard
 Route::get('/dashboard', [DashboardController::class, 'index'])
     ->name('dashboard');
